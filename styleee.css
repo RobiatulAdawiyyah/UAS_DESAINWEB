@@ -1,0 +1,147 @@
+* {
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", Roboto, "Helvetica Neue",
+                 Arial, sans-serif;
+  }
+
+  /* HEADING */
+  h1, h2, h3, h4, h5 {
+    font-weight: 600;
+    letter-spacing: 0.4px;
+  }
+  
+  h1 { color: #ff6fae; }
+  h2, h3 { color: #ff88b7; }
+  h4, h5 { color: #ff6fae; }
+  
+  /* PARAGRAF */
+  p, li {
+    color: #7a6a73;
+    font-size: 0.95rem;
+  }
+  
+  /* BRAND */
+  .cute-title {
+    color: #ff88b7;
+    text-shadow: 0 0 10px #ffc7dd;
+  }
+  
+  /* GREETING */
+  #greeting {
+    font-size: 1.1rem;
+    color: #ff6fae;
+    font-weight: 500;
+  }
+  
+  body {
+    background: linear-gradient(135deg,#ffe4f2,#fff,#e7f3ff);
+    color: #6b5b64;
+    line-height: 1.7;
+    background: linear-gradient(135deg,#ffe4f2,#fff,#e7f3ff);
+    padding-top: 90px;
+  }
+  
+  /* GLASS */
+  .bg-glass {
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(12px);
+  }
+  
+  /* TITLE */
+  .cute-title {
+    color: #ff88b7;
+    text-shadow: 0 0 10px #ffc7dd;
+  }
+  
+  /* NAVIGATION */
+  .nav-cute {
+    color: #ff6fae !important;
+    padding: 8px 18px;
+    border-radius: 30px;
+    transition: .3s;
+  }
+  
+  .nav-cute:hover {
+    background: rgba(255,136,183,.25);
+    box-shadow: 0 0 12px rgba(255,160,210,.6);
+  }
+  
+  .nav-btn {
+    background: linear-gradient(135deg,#ff88b7,#ff6ca5);
+    color: white !important;
+  }
+  
+  /* HERO */
+  .hero {
+    height: 100vh;
+    padding-top: 130px;
+  }
+  
+  /* CARD */
+  .glass-card {
+    background: rgba(255,255,255,0.55);
+    border-radius: 20px;
+    backdrop-filter: blur(14px);
+  }
+  
+  /* IMAGE */
+  .product-img, .gallery-img {
+    width: 100%;
+    border-radius: 20px;
+  }
+  
+  /* BUTTON */
+  .btn-pink {
+    background: #ff88b7;
+    color: white;
+    border-radius: 30px;
+  }
+  
+  /* LOGO */
+.logo {
+  width: 120px;
+  border-radius: 50%;
+  box-shadow: 0 0 20px rgba(255, 150, 200, 0.6);
+}
+
+/* CONTACT SECTION */
+.contact-section {
+  padding: 80px 0;
+}
+
+/* FORM STYLE */
+.form-control,
+.form-select,
+textarea {
+  border-radius: 18px;
+  border: 1px solid #f3c1d9;
+  background-color: rgba(255, 255, 255, 0.7);
+}
+
+.form-control:focus,
+.form-select:focus,
+textarea:focus {
+  box-shadow: 0 0 10px rgba(255, 150, 200, 0.6);
+  border-color: #ff88b7;
+}
+
+/* BUTTON SUBMIT */
+.btn-primary {
+  background-color: #ff88b7;
+  border: none;
+  border-radius: 30px;
+  padding: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #ff6ca5;
+  transform: scale(1.03);
+}
+
+/* CONTACT INFO TEXT */
+.contact-info p {
+  margin-bottom: 6px;
+  color: #555;
+}
